@@ -14,10 +14,10 @@
             3. Shows a winning message and highlights the result
             4. Has a restart button to reset the board without refreshing the page
 
-##     What I learned building this
+#     What I learned building this
             Honestly, this one taught me the most about logic and thinking like a programmer. I had to figure out how to check all 8 possible win combinations using arrays, and that pushed me to understand loops and conditionals much better. I also learned how to manipulate the DOM — selecting elements, adding event listeners, and dynamically updating content based on user actions. Getting the turn-switching logic right without bugs took a few tries!
 
-# -------------------------------------------------------------------------------------------------------------------------------
+ 
 
 #    Project 2 — Stone Paper Scissors
             A simple game where you pick your move and the computer randomly picks its own. The result is shown instantly.
@@ -28,9 +28,9 @@
             3. Game logic determines who wins and displays the result
             4. Score is tracked across multiple rounds
 
-##   What I learned building this
+#   What I learned building this
             This project was my first real experience using Math.random() and understanding how to generate and use random values in JavaScript. I also got comfortable with if-else chains and writing clean conditional logic. The trickiest part was making sure the comparison between player and computer choices covered every possible case without repeating code. I also learned about keeping score in variables and updating the UI dynamically every round.
-# -------------------------------------------------------------------------------------------------------------------------------
+
 
 #    Project 3 — Currency Converter
          A practical little tool that converts amounts between different currencies. This one felt the most "real-world" to me.
@@ -40,10 +40,10 @@
             2. Displays the converted value instantly
             3. Dropdown menus for currency selection (USD, INR, EUR, GBP, and more)
 
-##   What I learned building this
+#   What I learned building this
         This project introduced me to working with exchange rate data and how to structure a conversion formula properly. I learned how to populate dropdown menus dynamically using JavaScript and how to handle user input from forms. It also helped me understand how to keep the UI responsive to user interactions without needing a page reload. If you work with an API version, this is also where I first got a taste of fetch() and understanding JSON responses — which felt like a big step up.
 
-# -------------------------------------------------------------------------------------------------------------------------------
+ 
 
   
 
