@@ -1,7 +1,5 @@
 # Javascript-Projects
 
-
-#  Projects Collection
 Hey there! Welcome to my mini projects repository. This is a collection of three small but fun projects I built while learning the fundamentals of web development. Each project taught me something different, and together they helped me get a real feel for how HTML, CSS, and JavaScript work together.
 I'm still learning, and these projects are a reflection of where I am in my journey — nothing fancy, just honest work and a lot of trial and error. I hope you enjoy exploring them!
 
